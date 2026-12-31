@@ -33,7 +33,7 @@ The initial build does not bundle all ten translation models, camera OCR, live t
 4. Add conversation mode with alternating speaker turns and playback.
 5. Add more languages only after verifying on-device model coverage, quality, size and licensing.
 
-## Build a free APK on GitHub (no builder watermark)
+## Build APK on GitHub
 1. Create a new **public** repository on GitHub (public repositories get standard GitHub Actions minutes at no charge, subject to GitHub's current limits).
 2. Upload the complete contents of this project folder to the repository. Make sure the `.github/workflows/build-apk.yml` file is included.
 3. Open the repository's **Actions** tab and select **Build Android APK**.
